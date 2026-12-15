@@ -61,3 +61,9 @@ go -C tools/carlife-route-guard test ./...
 Android 构建脚本位于 `phone/app/build.ps1`，需 Android SDK、JDK 和自行管理的签名配置。不要把口令或密钥提交到仓库。自行签名的 APK 不保证能覆盖已安装版本。
 
 QNX 渲染器仅以安装包中的 `qnx/traffic-renderer.so` 提供，不含其源码、头文件、测试替身或构建工程。此分支不包含完整固件、HUD 宿主、诊断记录器或内部联调资料，不能从本分支重建全部发行物。代码可见不代表第三方组件或二进制已获得再分发授权。
+
+## 赞赏支持
+
+如果这个项目对你有帮助，欢迎用微信扫码赞赏。谢谢支持！
+
+<img src="docs/images/wechat-reward.png" width="420" alt="微信赞赏码">
